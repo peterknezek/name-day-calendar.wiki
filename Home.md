@@ -1,4 +1,4 @@
-Welcome to the nameday wiki!
+Welcome to the name day wiki!
 
 Here you can find more information about file structure and used sources for internal data that are provided from module. It's necessary follow specific format for correct dev-op usage.
 
