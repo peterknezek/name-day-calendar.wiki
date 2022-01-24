@@ -1,4 +1,4 @@
-**References to official resources for countries**:
+**References to official resources by country**:
 
 ## SK: Slovenská republika
 
