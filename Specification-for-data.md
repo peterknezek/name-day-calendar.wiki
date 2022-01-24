@@ -13,7 +13,7 @@ data
 <!-- tree! -->
 _Example: Slovakia has country code `SK` so in the `data/countries` folder will be file `SK.yaml` which contain all name days._
 
-## Structure of <country_code>.yaml
+## Structure of `.yaml`
 
 File contain all name days for country in specific format.
 
