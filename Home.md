@@ -4,7 +4,7 @@ Here you can find more information about file structure and used sources for int
 
 
 ## Contribution
-If you like to contribute please read [CONTRIBUTING.md][].
+If you like to contribute please read [CONTRIBUTING.md](https://github.com/peterknezek/name-day/blob/main/CONTRIBUTING.md).
 
 And please check before commit:
 * [Specification for data](https://github.com/peterknezek/nameday/wiki/Specification-for-data)
