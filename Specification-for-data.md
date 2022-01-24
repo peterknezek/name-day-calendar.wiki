@@ -1,5 +1,3 @@
-# Specification for data
-
 Source data are located in the `/data` folder.
 
 ## Folder structure
