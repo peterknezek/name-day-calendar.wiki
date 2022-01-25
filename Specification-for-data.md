@@ -2,7 +2,7 @@ Source data are located in the `/data` folder.
 
 ## Folder structure
 
-Every country has own file with name of `country code`.
+Every country has its own file with the name of `country code`.
 
 <!-- !tree -->
 ```
@@ -11,11 +11,11 @@ data
 └──── <country_code>.yaml
 ```
 <!-- tree! -->
-_Example: Slovakia has country code `SK` so in the `data/countries` folder will be file `SK.yaml` which contain all name days._
+_Example: Slovakia has country code `SK` so in the `data/countries` folder will be file `SK.yaml` which contains all name days._
 
 ## Structure of `.yaml`
 
-File contain all name days for country in specific format.
+The file contains all name days for the country in a specific format.
 
 The structure looks as follows:
 
@@ -23,8 +23,8 @@ The structure looks as follows:
 namedays:
   <country_code>:
     countrie:
-      sk: Slovenská republika  # name of country
-      en: Slovakia             # name of country in en
+      sk: Slovenská republika  # name of the country
+      en: Slovakia             # name of the country in en
     days:
       ...
       <date>:                  # date format "MM-DD", e.g. 06-29
@@ -37,7 +37,7 @@ namedays:
       ...
 ```
 - `<country_code>` is the IANA code of the country
-- `<date>` is in the two digit number format
+- `<date>` is in the two-digit number format
 
 ## Grammar for day rules
 
@@ -52,7 +52,7 @@ A fixed day in a year is attributed with `MM-DD` in ISO notation.
 
 ### Sex types of names
 
-Different names for female and male are used in culture. Also there exist unisex names.
+Different names for female and male are usually in culture. Also, there exist unisex names.
 
 **Options**:
 
