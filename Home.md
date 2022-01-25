@@ -1,6 +1,6 @@
 Welcome to the name day wiki!
 
-Here you can find more information about file structure and used sources for internal data that are provided from module. It's necessary follow specific format for correct dev-op usage.
+Here you can find more information about file structure and used sources for internal data that are provided from the _name-day_ package. It's necessary to follow a specific format for correct dev-op usage.
 
 
 ## Contribution
