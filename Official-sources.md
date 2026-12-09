@@ -15,3 +15,7 @@ There is no official (state-issued or legally binding) name-day calendar in Spai
 ## HU: Magyarország
 
 There is no legally binding name-day calendar in Hungary. The authority on given names is the HUN-REN Research Institute for Linguistics (HUN-REN Nyelvtudományi Kutatóközpont, formerly MTA Nyelvtudományi Intézet), which maintains the official list of approved given names (*utónévjegyzék*) and records the name days (*névnapok*) of each name. Printed calendars (*névnaptár*) show only one or two main names per day; this package follows that commonly published calendar (see also [Hungarian Wikipedia – Magyar névnapok listája naptári sorrendben](https://hu.wikipedia.org/wiki/Magyar_n%C3%A9vnapok_list%C3%A1ja_napt%C3%A1ri_sorrendben)). In leap years the leap day is 02-24, so name days from 02-24 to 02-28 shift by one day; the data uses regular-year dates.
+
+## PL: Polska
+
+There is no official (state-issued or legally binding) name-day calendar in Poland; neither the Polish Language Council (*Rada Języka Polskiego*) nor any other public body maintains one. The traditional list of *imieniny* derives from the Roman Catholic calendar of saints (General Roman Calendar, *Martyrologium Romanum*, and the proper calendar of the Church in Poland), supplemented by calendar publishers with Old Polish (Slavic) names. Wall and tear-off calendars therefore differ in details and often list many names per day; this package keeps the 2–4 names most commonly printed for each day, including 29 February (Dobronieg, Roman).
