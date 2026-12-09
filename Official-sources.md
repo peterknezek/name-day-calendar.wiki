@@ -1,5 +1,9 @@
 **References to official resources by country**:
 
+## AT: Österreich
+
+There is no official (state-issued or legally binding) name-day calendar in Austria. A person celebrates their *Namenstag* on the feast of the saint they are named after, so the accepted reference is the Catholic calendar of saints: the *Regionalkalender für das deutsche Sprachgebiet* (used in Austria under the Österreichische Bischofskonferenz) together with the Roman Martyrology (*Martyrologium Romanum*, 2004). Austrian calendars print one to three customary names per day from it, and Austrian patrons are kept on their Austrian dates (e.g. Severin 01-08, Josef 03-19, Florian 05-04, Hemma 06-27, Rupert and Virgil 09-24, Koloman 10-13, Leopold 11-15). Because many names have several saints, published calendars can differ in a few names.
+
 ## SK: Slovenská republika
 
 Latest list of names: [culture.gov.sk - PDF](https://www.culture.gov.sk/wp-content/uploads/2020/03/Oficialne-kalendarium_cely-rok_aktualizovane-po-18.-11.-2020.pdf)
